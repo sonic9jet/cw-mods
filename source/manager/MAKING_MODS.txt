@@ -1,0 +1,16 @@
+I want to make a mod for the game Content Warning using CW Mod Manager.
+
+Rules the mod must follow:
+- One C# file. It is compiled with the old Windows compiler (C# 5 only: no $"" strings, no ?. operator, no => members).
+- It needs: public static class ModEntry { public static void Load() }
+- In Load(), create a GameObject, call DontDestroyOnLoad on it, set hideFlags to HideAndDontSave and add your MonoBehaviour.
+- Only reference mscorlib, netstandard and the UnityEngine modules (Core, Physics, Audio, IMGUI, TextRendering).
+- Reach the game's own classes (in Assembly-CSharp) through reflection.
+- Write errors to CWMods\log.txt.
+- Also give me a .bat file that compiles it into the CWMods folder.
+
+Here is my example mod:
+[paste ExampleMod.cs here]
+
+My idea:
+[describe your mod here]
